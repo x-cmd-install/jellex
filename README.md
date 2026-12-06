@@ -14,15 +14,15 @@ x install jellex
 
 ## Code insight
 
-Total: **237** lines of code across **10** files in the top 5 languages.
+Total: **1,736** lines of code across **18** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 231 | 13 | 63 | 4 |
+| Python | 1,726 | 73 | 405 | 10 |
+| Json | 4 | 0 | 0 | 3 |
 | Sh | 3 | 5 | 1 | 3 |
 | ForgeConfig | 2 | 0 | 0 | 1 |
 | Autoconf | 1 | 0 | 0 | 1 |
-| Markdown | 0 | 40 | 22 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 122 · **Forks**: 2 · **Open issues**: 6 · **Contributors**: 2
+- **Stars**: 123 · **Forks**: 2 · **Open issues**: 6 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 4 · **Open PRs**: 3 · **Closed issues**: 3 · **Open issues**: 3 · **Commits**: 95
+- **Releases**: 0 · **Merged PRs**: 6 · **Open PRs**: 1 · **Closed issues**: 5 · **Open issues**: 1 · **Commits**: 113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2025-12-10 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last720d | 2024-12-15 | 0 | 0 | 3 | 0 | 3 | 0 |
+| 30d | 2026-11-06 | 0 | 2 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 2 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 2 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 0 | 2 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-11 | 0 | 2 | 1 | 0 | 1 | 0 |
+| last720d | 2024-12-16 | 0 | 2 | 1 | 2 | 1 | 18 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for jellex lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:54:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:32:46Z._
