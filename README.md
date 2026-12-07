@@ -14,13 +14,13 @@ x install jellex
 
 ## Code insight
 
-Total: **1,736** lines of code across **18** files in the top 5 languages.
+Total: **1,766** lines of code across **19** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,726 | 73 | 405 | 10 |
+| Python | 1,755 | 82 | 411 | 10 |
 | Json | 4 | 0 | 0 | 3 |
-| Sh | 3 | 5 | 1 | 3 |
+| Sh | 4 | 6 | 2 | 4 |
 | ForgeConfig | 2 | 0 | 0 | 1 |
 | Autoconf | 1 | 0 | 0 | 1 |
 
@@ -39,24 +39,45 @@ Lowest-scoring checks:
 - **Upstream**: <https://github.com/kellyjonbrazil/jellex>
 - **License**: MIT
 
+## Release
+
+- **Latest**: `v1.0.0` (2026-12-06)
+- **Last commit**: 2026-12-06
+- **Assets in release**: 10
+
 ## Popularity
 
 - **Stars**: 123 · **Forks**: 2 · **Open issues**: 6 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 6 · **Open PRs**: 1 · **Closed issues**: 5 · **Open issues**: 1 · **Commits**: 113
+- **Releases**: 1 · **Merged PRs**: 7 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 0 · **Commits**: 124
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 2 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 2 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 2 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-09 | 0 | 2 | 1 | 0 | 1 | 0 |
-| 360d | 2025-12-11 | 0 | 2 | 1 | 0 | 1 | 0 |
-| last720d | 2024-12-16 | 0 | 2 | 1 | 2 | 1 | 18 |
+| 30d | 2026-11-07 | 1 | 3 | 0 | 0 | 0 | 26 |
+| last60d | 2026-10-08 | 1 | 3 | 0 | 0 | 0 | 26 |
+| 90d | 2026-09-08 | 1 | 3 | 0 | 1 | 0 | 26 |
+| last180d | 2026-06-10 | 1 | 3 | 0 | 1 | 0 | 26 |
+| 360d | 2025-12-12 | 1 | 3 | 0 | 1 | 0 | 26 |
+| last720d | 2024-12-17 | 1 | 3 | 0 | 3 | 0 | 29 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [jellex-1.0.0-1.aarch64.rpm](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-1.aarch64.rpm) | 10.0 MiB | `runtime/rpm/aarch64` |
+| [jellex-1.0.0-1.x86_64.rpm](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-1.x86_64.rpm) | 10.1 MiB | `runtime/rpm/x86_64` |
+| [jellex-1.0.0-darwin-aarch64.tar.gz](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-darwin-aarch64.tar.gz) | 10.4 MiB | `native/darwin/arm64` |
+| [jellex-1.0.0-darwin-x86_64.tar.gz](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-darwin-x86_64.tar.gz) | 10.5 MiB | `native/darwin/x64` |
+| [jellex-1.0.0-linux-aarch64.tar.gz](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-linux-aarch64.tar.gz) | 10.1 MiB | `native/linux/arm64` |
+| [jellex-1.0.0-linux-x86_64.tar.gz](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-linux-x86_64.tar.gz) | 10.3 MiB | `native/linux/x64` |
+| [jellex-1.0.0-windows.zip](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-windows.zip) | 9.9 MiB | `native/win/x64` |
+| [jellex-1.0.0.msi](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0.msi) | 10.5 MiB | `other` |
+| [jellex_1.0.0-1_amd64.deb](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex_1.0.0-1_amd64.deb) | 10.2 MiB | `runtime/deb/amd64` |
+| [jellex_1.0.0-1_arm64.deb](https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex_1.0.0-1_arm64.deb) | 10.1 MiB | `runtime/deb/arm64` |
 
 ## Improve this data
 
@@ -67,4 +88,4 @@ Install metadata for jellex lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:32:46Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:25:43Z._
