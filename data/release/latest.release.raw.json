@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 10477568,
       "digest": "sha256:9430438df4cf8e0b5243bb81523bf9879ec4cb3ad75cf03f4ed613f6d56eb435",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:18:39Z",
       "updated_at": "2026-12-07T00:18:44Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-1.aarch64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10620744,
       "digest": "sha256:7493ec9e35f90cdcac4287e71720accbc1161838ca1d328eba03a2f396be32e5",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:18:44Z",
       "updated_at": "2026-12-07T00:18:49Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10932000,
       "digest": "sha256:509d6d2e617db2f7005a93e528a6b2510557018f5e52f7682877e06481874a19",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:09:19Z",
       "updated_at": "2026-12-07T00:09:25Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-darwin-aarch64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11006417,
       "digest": "sha256:988ca989ae50dff9778aed55a906339149eedc1fe3320f639b3009bf96df6455",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:09:25Z",
       "updated_at": "2026-12-07T00:09:30Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-darwin-x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10637276,
       "digest": "sha256:f1b8d909994d13e5c341b4f623e3940f9c325c737135bdd2302b7f296662b969",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:15:55Z",
       "updated_at": "2026-12-07T00:16:01Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-linux-aarch64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10779261,
       "digest": "sha256:639d58b1f75375cc8f4dace0ed7a78bea92e6c6ddab03270cae786bafffcc272",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-07T00:16:01Z",
       "updated_at": "2026-12-07T00:16:06Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-linux-x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10380670,
       "digest": "sha256:0e9bb699229d52a4fe7c08e45b5b310db83e9379f7fd18e6cd26315d9c6ae3de",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-07T00:09:30Z",
       "updated_at": "2026-12-07T00:09:36Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0-windows.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11048960,
       "digest": "sha256:e1d8e40c0730930cdb7d3b104fa951ddfea57d8263b98e98e5332187042575c2",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:09:36Z",
       "updated_at": "2026-12-07T00:09:41Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex-1.0.0.msi"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 10689372,
       "digest": "sha256:836933dbacb3d27db73b951c87502f8265aeef596a4475a8f45c6397383a2d3f",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:18:28Z",
       "updated_at": "2026-12-07T00:18:33Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex_1.0.0-1_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 10549460,
       "digest": "sha256:c270f61067b22af7b952ddb9a449173c66f0a56a4d432812dc66d2a5255954cf",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-07T00:18:33Z",
       "updated_at": "2026-12-07T00:18:39Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jellex/releases/download/v1.0.0/jellex_1.0.0-1_arm64.deb"
