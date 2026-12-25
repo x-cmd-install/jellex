@@ -24,16 +24,6 @@ Total: **1,766** lines of code across **19** files in the top 5 languages.
 | ForgeConfig | 2 | 0 | 0 | 1 |
 | Autoconf | 1 | 0 | 0 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **1.8 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 0/17 approved changesets -- score normalized to 0
-- **Dangerous-Workflow** (-1/10) — no workflows found
-
 ## Source
 
 - **Upstream**: <https://github.com/kellyjonbrazil/jellex>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 3 | 0 | 0 | 0 | 26 |
-| last60d | 2026-10-25 | 1 | 3 | 0 | 0 | 0 | 26 |
-| 90d | 2026-09-25 | 1 | 3 | 0 | 0 | 0 | 26 |
-| last180d | 2026-06-27 | 1 | 3 | 0 | 1 | 0 | 26 |
-| 360d | 2025-12-29 | 1 | 3 | 0 | 1 | 0 | 26 |
-| last720d | 2025-01-03 | 1 | 3 | 0 | 3 | 0 | 29 |
+| 30d | 2026-11-25 | 1 | 3 | 0 | 0 | 0 | 26 |
+| last60d | 2026-10-26 | 1 | 3 | 0 | 0 | 0 | 26 |
+| 90d | 2026-09-26 | 1 | 3 | 0 | 0 | 0 | 26 |
+| last180d | 2026-06-28 | 1 | 3 | 0 | 1 | 0 | 26 |
+| 360d | 2025-12-30 | 1 | 3 | 0 | 1 | 0 | 26 |
+| last720d | 2025-01-04 | 1 | 3 | 0 | 3 | 0 | 29 |
 
 ## Release assets
 
@@ -88,4 +78,4 @@ Install metadata for jellex lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:20:15Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:25:35Z._
